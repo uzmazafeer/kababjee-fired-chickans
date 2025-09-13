@@ -1,0 +1,385 @@
+ * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+    }
+
+    .navbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background:white;
+      padding: 10px 20px;
+      color: white;
+    }
+
+    .navbar-left {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .navbar button {
+      padding: 8px 15px;
+      border: none;
+      border-radius: 5px;
+      background:red;
+      color: black;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .navbar .contact {
+      font-size: 16px;
+      font-weight: 500;
+    }
+
+    .navbar .logo img {
+      height: 40px;
+    } 
+
+
+
+
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body1 {
+  background: #fff;
+  padding: 20px;
+}
+
+.menu-container {
+  display: flex;
+  flex-wrap: nowrap;  /* ek line me hi sab aaenge */
+  overflow-x: auto;   /* scroll enable hoga */
+  gap: 30px;
+}
+
+
+/* .menu-container {
+  display: flex;
+  justify-content: flex-start;  /* items left se start honge */
+  /* align-items: center;
+  flex-wrap: nowrap;           /* wrap hata diya */
+  /* gap: 30px;
+  overflow-x: auto;            /* horizontal scroll enable */
+  /* scrollbar-width: thin;       firefox ke liye slim scrollbar */
+/* } */ 
+
+.menu-container::-webkit-scrollbar {
+  height: 8px; /* scrollbar ki height */
+}
+
+.menu-container::-webkit-scrollbar-thumb {
+  background: red;
+  border-radius: 4px;
+}
+
+.menu-item {
+  text-align: center;
+  min-width: 120px;  /* fix width for scrollable items */
+  cursor: pointer;
+  flex-shrink: 0;    /* shrink na ho */
+}
+
+.menu-item img {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #f00; /* red circle background */
+  padding: 5px;
+   object-fit: contain; 
+}
+
+.menu-item p {
+  margin-top: 8px;
+  font-size: 14px;
+  font-weight: bold;
+  color: #000;
+}
+
+.menu-item p.red-text {
+  color: red;
+}
+
+/* Hover effect */
+.menu-item:hover img {
+  transform: scale(1.1);
+  transition: 0.3s;
+}
+
+
+
+    /* Container center karne ke liye (optional) */
+    body2 {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      margin: 0;
+      background: #f5f5f5;
+      font-family: Arial, sans-serif;
+    }
+
+    /* input+button ka wrapper */
+    .input-with-arrow {
+      display: flex;
+      align-items: center;
+      gap: 0;
+      background: transparent;
+      border-radius: 8px;
+      overflow: hidden; /* taake corners ek jaisay rahain */
+      box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    }
+
+    /* input style (red background) */
+    .input-with-arrow input {
+      padding: 12px 14px;
+      font-size: 16px;
+      border: none;
+      outline: none;
+      background: #e53935; /* red */
+      color: #fff;         /* text white */
+      min-width: 260px;
+    }
+
+    /* arrow button style (red too) */
+    .input-with-arrow button {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0 16px;
+      border: none;
+      background: #b71c1c; /* slightly darker red for contrast */
+      color: #fff;
+      cursor: pointer;
+      height: 100%;
+      font-size: 18px;
+    }
+
+    .input-with-arrow button:active { transform: translateY(1px); }
+
+    /* focus accessibility */
+    .input-with-arrow input:focus,
+    .input-with-arrow button:focus {
+      box-shadow: 0 0 0 3px rgba(229,57,53,0.15);
+    }
+
+    /* responsive chhota screen ke liye */
+    @media (max-width: 420px) {
+      .input-with-arrow input { min-width: 160px; font-size: 15px; padding: 10px; }
+      .input-with-arrow button { padding: 0 12px; font-size: 16px; }
+    }
+
+
+     body {
+      font-family: Arial, sans-serif;
+      background: #f9f9f9;
+      margin: 0;
+      padding: 20px;
+    }
+
+    .section-title {
+      font-size: 22px;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      margin-bottom: 5px;
+    }
+
+    .section-title span {
+      color: orange;
+      margin-right: 8px;
+      font-size: 20px;
+    }
+
+    .subtitle {
+      color: #555;
+      margin-bottom: 20px;
+    }
+
+    .card-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+      position: relative;
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      width: 50px;
+      height: 50px;
+      object-fit: cover;
+    }
+
+    .card h3 {
+      margin: 10px 0;
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    .price {
+      position: absolute;
+      bottom: 10px;
+      right: 10px;
+      background: #fff;
+      border-radius: 20px;
+      padding: 5px 12px;
+      font-size: 14px;
+      font-weight: bold;
+      box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+    }
+
+
+     :root{
+      --card-w: 340px;
+      --card-h: 340px;
+      --radius: 14px;
+      --shadow: 0 8px 20px rgba(0,0,0,0.18);
+      --accent: rgba(255,255,255,0.95);
+    }
+
+    /* Page centering */
+    body{
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      min-height:100vh;
+      margin:0;
+      background:#f3f5f6;
+      font-family: 'Helvetica Neue', Arial, sans-serif;
+    }
+
+
+
+    /* Card container */
+ * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f4f4f4;
+      padding: 30px;
+    }
+
+    /* Container: 4 cards ek row me */
+    .card-container {
+      display: flex;
+      justify-content: space-around;
+      gap: 20px;       /* cards ke beech ka space */
+       gap: 20px;           /* cards ke beech gap */
+  flex-wrap: wrap; ;
+    }
+
+    /* Card Design */
+   body {
+      font-family: Arial, sans-serif;
+      background: #f9f9f9;
+      margin: 0;
+      padding: 20px;
+    }
+
+    .popular-items {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .popular-items h2 {
+      font-size: 28px;
+      margin-bottom: 5px;
+    }
+
+    .popular-items .subtitle {
+      color: gray;
+      margin-bottom: 20px;
+    }
+
+    .card-container {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap; /* responsive ke liye */
+      gap: 20px;
+    }
+
+    .card {
+      position: relative;
+      width: 300px;
+      height: 200px;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      cursor: pointer;
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    .card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .overlay {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0,0,0,0.3);
+    }
+
+    .card-title {
+      position: absolute;
+      bottom: 40px;
+      left: 10px;
+      color: #fff;
+      font-weight: bold;
+      font-size: 18px;
+    }
+
+    .price {
+      position: absolute;
+      bottom: 10px;
+      left: 10px;
+      color: #ffeb3b;
+      font-size: 16px;
+      font-weight: bold;
+    }
+
+    /* image center mein */
+    .extra-img {
+      margin-top: 40px;
+       text-align: center;
+    }
+
+    .extra-img img {
+      max-width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
